@@ -1,4 +1,4 @@
-## Bioinformatician's name: Leonardo 👨‍🎨
+## It's me, Leonardo 👨‍🎨
 
 I am currently a bioinformatician at the **Research Computing Platform** (Core Facility) of **IDIBAPS** (Barcelona), where I conduct multi-omics data analysis,ranging from bulk or single-cell sequencing to spatial image-based quantification. I occasionally teach colleagues from the centre some basic Nextflow and provide support with reproducible pipelines
 - 🧬 Genome, transcriptome and proteome analyses.
